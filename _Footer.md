@@ -1,0 +1,1 @@
+This is development wiki space for Telemed Prototype application
