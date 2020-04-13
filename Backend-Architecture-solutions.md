@@ -6,7 +6,9 @@
 
 _**Note:** to edit diagram please use [Online editing in Draw.io](https://app.diagrams.net/#HTelemedDevGroup%2FTelemedProtoApp%2Fmaster%2Fdocumentation%2Farchitecture%2FTelemed%20ChatRoom%20solution) link_
 
-***
+
+<br/><br/><br/><br/><br/><br/>
+
 
 ## Video conversations
 
@@ -14,12 +16,15 @@ _**Note:** to edit diagram please use [Online editing in Draw.io](https://app.di
 ` @TODO `
 
 
+<br/><br/><br/>
 
 
 
 
 
-***
+-----
+
+<br/><br/><br/><br/><br/><br/>
 
 ## Calendar Architecture
 
@@ -29,4 +34,5 @@ _**Note:** to edit diagram please use [Online editing in Draw.io](https://app.di
 
 _**Note:** to edit diagram please use [Online editing in Draw.io](https://app.diagrams.net/#HTelemedDevGroup%2FTelemedProtoApp%2Fmaster%2Fdocumentation%2Farchitecture%2FTelemed%20Calendar%20solution) link_
 
-***
+
+<br/><br/><br/><br/><br/><br/>
