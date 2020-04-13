@@ -1,6 +1,9 @@
 ## Chat Rooms architecture
 
-@TODO
+@TODO add textual description.
+#### Overall solution diagram
+
+_to edit diagram please use https://app.diagrams.net/#HTelemedDevGroup%2FTelemedProtoApp%2Fmaster%2Fdocumentation%2Farchitecture%2FTelemed%20ChatRoom%20solution link_
 
 ***
 
