@@ -28,7 +28,14 @@ _**Note:** to edit diagram please use [Online editing in Draw.io](https://app.di
 
 ## Calendar Architecture
 
-` @TODO add textual description.`
+#### Basic requirements
+* Calendar model shall support two core entity types: Appointment and AvailabilitySlot. for all types of the accounts.
+* Calendar UI component shall support two representation modes:
+** basic mode (work with appointments): in this mode an user can see his calendar with grayed out areas of his non-availability and colored blocks of all associated appointments. in this mode he can only update appointments (change details, propose shift or cancel). creation of new appointment is possible via special component only.
+** mode for managing availability. ! available only for Doctors. in this mode all availability slots are represented as colored blocks at the calendar. Doctor can create new slot, edit existing by clicking on it or delete one.
+* By default all patients receive one recurrent availability slot relevant to working hours, Doctors by default have no available slots and would need to create their schedule.
+
+
 #### Overall solution diagram
 ![](https://github.com/TelemedDevGroup/TelemedProtoApp/blob/master/documentation/architecture/Telemed%20Calendar%20solution.png)
 
