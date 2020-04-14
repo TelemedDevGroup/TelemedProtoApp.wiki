@@ -31,9 +31,12 @@ _**Note:** to edit diagram please use [Online editing in Draw.io](https://app.di
 #### Basic requirements
 * Calendar model shall support two core entity types: Appointment and AvailabilitySlot. for all types of the accounts.
 * Calendar UI component shall support two representation modes:
-** basic mode (work with appointments): in this mode an user can see his calendar with grayed out areas of his non-availability and colored blocks of all associated appointments. in this mode he can only update appointments (change details, propose shift or cancel). creation of new appointment is possible via special component only.
-** mode for managing availability. ! available only for Doctors. in this mode all availability slots are represented as colored blocks at the calendar. Doctor can create new slot, edit existing by clicking on it or delete one.
-* By default all patients receive one recurrent availability slot relevant to working hours, Doctors by default have no available slots and would need to create their schedule.
+* * basic mode (work with appointments): in this mode an user can see his calendar with grayed out areas of his non-availability and colored blocks of all associated appointments. in this mode he can only update appointments (change details, propose shift or cancel). creation of new appointment is possible via special component only.
+* * mode for managing availability. ! available only for Doctors. in this mode all availability slots are represented as colored blocks at the calendar. Doctor can create new slot, edit existing by clicking on it or delete one.
+* By default all patients receive one recurrent availability slot relevant to working week time, Doctors by default have no available slots and would need to create their schedule.
+* Calendar model shall work with absolute time. Adaptation to user's timezone shall be done on API level, on the level of service calls.
+* status and decisioning of every participant shall be tracked in the model. E.g. in case of a shifting proposal the another participant would need to accept or reject proposal.
+* in the config we shall define a minimal slot for appointment increment. For the first version of app it will be 15 mins interval. appointments shall be selected in correlation to this interval, with a start time to be correlated to such a breakdown. E.g. for availability slot 10:00 10:50 and interval of 15 the start of slots can be at 10:00, 10:15 and 10:30.
 
 
 #### Overall solution diagram
