@@ -2,4 +2,4 @@
 
  For that purpose we have 2 backend API endpoints:
 * Get survey content JSON with all the required questions and answers/options
-* Save filled survey to the database and pre-fill all the required information (e.g. user name or email) for chats, video-calls, prescriptions, etc.
+* Save filled survey to the database and pre-fill all the required information (e.g. user name, email or social security number) for chats, video-calls, prescriptions, etc.
